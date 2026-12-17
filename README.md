@@ -29,12 +29,17 @@ will be considered later on.
 
 ## Download and run
 
-1. Go to [Releases](../../releases) and download the latest `VirtuCamera_Desktop_v<version>.zip`.
+1. Go to [Releases](../../releases) and download the latest `VirtuCamera_Desktop_win_v<version>.zip`.
 2. Extract the zip.
 3. Double-click **VirtuCamera Desktop.exe**. There is no installer: the app runs as it is.
 
 **If Windows shows "Windows protected your PC":** the app isn't signed with a paid certificate, so
 Windows SmartScreen may warn you the first time. Click **More info**, then **Run anyway**.
+
+**Updates:** from version 0.9.3 on, the app updates itself. When a newer version is available,
+an **Update to v…** link appears next to the version number at the top. Click it and the app
+downloads the new version from GitHub and restarts. If you have 0.9.0, download the latest version
+here once by hand.
 
 **Administrator permission:** the app runs as your user and only asks for administrator
 permission when it needs to change or read the Windows Firewall (Windows asks once while the app
@@ -88,8 +93,9 @@ strict rules.
 ## Privacy
 
 - The app only connects to the internet to get the list of plug-ins from GitHub and download the
-  one you choose, and to check your internet connection and your computer's clock (Microsoft's
-  servers). It doesn't send any information about you or your computer.
+  one you choose, to check GitHub for a newer version of the app itself, and to check your
+  internet connection and your computer's clock (Microsoft's servers). It doesn't send any
+  information about you or your computer.
 - Its settings are kept in `%LOCALAPPDATA%\VirtuCamera\`.
 - Support reports are only created when you tick the report box, and are saved on your Desktop
   for you to send them if you wish.
