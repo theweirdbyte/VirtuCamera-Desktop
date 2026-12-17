@@ -1,1 +1,118 @@
-# VirtuCamera-Desktop
+# VirtuCamera Desktop
+
+**VirtuCamera Desktop** is a free Windows app that helps you get VirtuCamera working on your computer.
+
+> **Beta: work in progress.** VirtuCamera Desktop is still in its testing phase, so you may run into
+> errors or rough edges. If something doesn't work as expected, please let us know (see
+> [Feedback and problems](#feedback-and-problems)).
+
+## What it does
+
+- **Installation:** installs, updates and uninstalls the VirtuCamera plug-in for your 3D app (Maya,
+  Blender, Houdini, Cinema 4D, 3ds Max and Nuke). It picks the right plug-in for each version, so
+  you don't need to know where the files go.
+- **Connection:** finds out why the VirtuCamera app on your phone can't connect to the plug-in
+  (firewall, network, internet, the computer's clock…) and fixes the firewall for you.
+- **Performance:** checks why VirtuCamera may run slowly or stutter on your computer (processor,
+  graphics, memory, power settings, Wi-Fi…) and tells you what to change.
+
+When a result has an answer in our [FAQ](https://virtucamera.com/faq/), click it to open that
+question.
+
+## Requirements
+
+- Windows 10 or Windows 11 (64-bit).
+- Nothing else to install.
+
+For now, VirtuCamera Desktop is only available for Windows. Versions for other operating systems
+will be considered later on.
+
+## Download and run
+
+1. Go to [Releases](../../releases) and download the latest `VirtuCamera_Desktop_v<version>.zip`.
+2. Extract the zip.
+3. Double-click **VirtuCamera Desktop.exe**. There is no installer: the app runs as it is.
+
+**If Windows shows "Windows protected your PC":** the app isn't signed with a paid certificate, so
+Windows SmartScreen may warn you the first time. Click **More info**, then **Run anyway**.
+
+**Administrator permission:** the app runs as your user and only asks for administrator
+permission when it needs to change or read the Windows Firewall (Windows asks once while the app
+is open). The buttons that need it show Windows' shield icon.
+
+## How to use it
+
+The app has three tabs. In all of them, **Show details** (at the bottom) shows more information:
+versions, folders, numbers and the checks that are OK.
+
+### Installation
+
+![Installation tab](images/installation.png)
+
+1. Choose your 3D app.
+2. Choose its version. If there is more than one build of the plug-in for that version, a
+   **Build** row lets you pick one; the newest is chosen for you.
+3. Close the 3D app and click **Install**. Once it's installed, the same button reinstalls it, and
+   **Uninstall** removes it.
+
+If a version can't be installed yet, the app tells you why: for example, open that version of
+your 3D app once first, so that Windows creates its settings folder. The plug-in list comes from
+GitHub; **Refresh the plug-in list** gets it again.
+
+### Connection
+
+![Connection tab](images/connection.png)
+
+1. Open your 3D app and click **Start Serving** in the VirtuCamera plug-in.
+2. Try to connect from the VirtuCamera app once.
+3. Click **Check**.
+
+Leave **Port** as it is unless you changed it in the plug-in. **Phone IP** is optional (you'll find
+it in your phone's Wi-Fi settings): with it, the app also checks that your phone is on the same
+network. If Windows Firewall is blocking VirtuCamera, click **Fix firewall**; **Remove the firewall
+rule** undoes it.
+
+### Performance
+
+![Performance tab](images/performance.png)
+
+1. Open your 3D app, click **Start Serving** and connect the VirtuCamera app.
+2. Keep the phone connected and showing the viewport while the check runs.
+3. Click **Check**. It takes about 10 seconds.
+
+It rates your computer for your 3D app and checks the Windows settings that can slow it down
+(power plan, battery, the graphics card used by your 3D app), the current load and the Wi-Fi.
+With **Phone IP** it also measures the Wi-Fi delay to your phone. The results are a guide, not
+strict rules.
+
+## Privacy
+
+- The app only connects to the internet to get the list of plug-ins from GitHub and download the
+  one you choose, and to check your internet connection and your computer's clock (Microsoft's
+  servers). It doesn't send any information about you or your computer.
+- Its settings are kept in `%LOCALAPPDATA%\VirtuCamera\`.
+- Support reports are only created when you tick the report box, and are saved on your Desktop
+  for you to send them if you wish.
+
+## Feedback and problems
+
+We'd be very grateful for your feedback. If you run into a problem, please write to
+**contact@virtucamera.com**.
+
+To help us understand and solve it quickly, please include as much detail as you can:
+
+- your Windows version, and your 3D app and its version;
+- what you did, what you expected and what happened instead;
+- screenshots of the app and any error message;
+- the support report, if the problem is in the Connection or Performance tab (tick
+  "Save a detailed report for VirtuCamera support" before clicking Check; the file is saved on
+  your Desktop).
+
+As we're a small team, we can only follow up on reports that include these details, and
+detailed reports let us get straight to solving the problem. Thank you for helping us improve
+VirtuCamera Desktop!
+
+## License
+
+VirtuCamera Desktop is free to use under the terms of its [license](LICENSE.txt), also included in
+the download.

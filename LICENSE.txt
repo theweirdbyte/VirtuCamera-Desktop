@@ -1,0 +1,128 @@
+VirtuCamera Desktop License
+Copyright (c) 2026 The Weird Byte S.L.
+All rights reserved.
+
+This License governs your download, installation, use, and possession of
+VirtuCamera Desktop, a desktop application distributed by The Weird Byte S.L.
+to help install the VirtuCamera plugins and diagnose the connection and
+performance of the VirtuCamera App with a supported Digital Content Creation
+host application (the “Software”).
+
+By downloading, installing, copying, accessing, or using the Software, you agree
+to this License. If you do not agree, do not download or use the Software.
+
+1. License Grant
+
+Subject to your compliance with this License, The Weird Byte S.L. grants you a
+limited, non-exclusive, non-transferable, non-sublicensable, revocable license to
+download and use the Software free of charge, solely for its intended purpose:
+installing, updating, and uninstalling VirtuCamera plugins, and checking the
+connection and performance of your computer for use with the VirtuCamera App.
+
+2. Plugins and the VirtuCamera App
+
+The Software downloads VirtuCamera plugins from the official distribution
+channels of The Weird Byte S.L. Each plugin is governed by its own license, and
+the VirtuCamera App by its applicable plan, license, or subscription terms.
+
+This License does not grant, expand, replace, or reduce any rights or
+restrictions applicable to the plugins or to the VirtuCamera App.
+
+3. Changes Made to Your Computer
+
+At your request, the Software may copy and remove plugin files in the folders of
+your host applications, add or remove a Windows Firewall rule for VirtuCamera,
+and read system and network information needed for its checks. You are
+responsible for deciding whether to make these changes and for keeping backups
+of your data and host application settings.
+
+4. Beta Software
+
+The Software is provided as a test (beta) version. It may contain errors, may
+not work as expected, and may be changed, suspended, or discontinued at any time
+without notice.
+
+5. Restrictions
+
+Except as expressly permitted by this License or by mandatory law, you must not:
+
+(a) sell, resell, license, sublicense, distribute, redistribute, publish,
+market, lease, rent, lend, assign, transfer, share, white-label, bundle,
+commercialize, or otherwise exploit the Software as a product;
+(b) make the Software available to third parties except as expressly authorized
+by The Weird Byte S.L. in writing;
+(c) modify, adapt, translate, create derivative works from, reverse engineer,
+decompile, disassemble, or otherwise attempt to derive source code from the
+Software;
+(d) remove, alter, or obscure any copyright, trademark, attribution,
+proprietary notice, or disclaimer in the Software;
+(e) use the Software to circumvent licensing checks, paywalls, technical
+restrictions, or security measures of the VirtuCamera App, its plugins, or any
+related service.
+
+6. No Redistribution
+
+The Software may be distributed only by The Weird Byte S.L. or by a party
+expressly authorized by The Weird Byte S.L. in writing.
+
+Any redistribution, reposting, mirroring, repackaging, resale, sublicensing,
+or onward distribution of the Software is strictly prohibited.
+
+7. Ownership
+
+The Software is licensed, not sold. The Software and all related intellectual
+property rights are and remain the exclusive property of The Weird Byte S.L. and
+its licensors.
+
+8. Third-Party Components and Services
+
+The Software may include or depend on third-party software components and may
+connect to third-party services (such as GitHub, to obtain the list of plugins
+and download them, and Microsoft servers, to check the internet connection and
+the computer's clock). Those components and services are subject to their own
+applicable terms where required.
+
+9. Termination
+
+This License begins when you first download or use the Software and continues
+until terminated.
+
+The Weird Byte S.L. may suspend or terminate this License immediately if you
+breach this License, breach the applicable VirtuCamera terms, or if your use
+creates legal, security, or operational risk.
+
+Upon termination, you must stop using the Software and delete all copies in your
+possession or control.
+
+10. Disclaimer of Warranties
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE SOFTWARE IS PROVIDED “AS IS” AND
+“AS AVAILABLE,” WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED,
+STATUTORY, OR OTHERWISE, INCLUDING WITHOUT LIMITATION WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT,
+ACCURACY, OR COMPATIBILITY. THE RESULTS OF THE CHECKS ARE GUIDANCE ONLY AND
+MAY NOT BE COMPLETE OR ACCURATE FOR YOUR SYSTEM.
+
+11. Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL THE WEIRD BYTE S.L.
+OR ITS LICENSORS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL,
+EXEMPLARY, OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF PROFITS, REVENUE, DATA,
+GOODWILL, BUSINESS OPPORTUNITY, OR BUSINESS INTERRUPTION, ARISING OUT OF OR
+RELATING TO THE SOFTWARE OR THIS LICENSE, EVEN IF ADVISED OF THE POSSIBILITY
+OF SUCH DAMAGES.
+
+THE SOFTWARE IS PROVIDED FREE OF CHARGE AND YOU USE IT AT YOUR OWN RISK. TO THE
+MAXIMUM EXTENT PERMITTED BY LAW, THE WEIRD BYTE S.L. AND ITS LICENSORS SHALL HAVE
+NO LIABILITY WHATSOEVER ARISING OUT OF OR RELATING TO THE SOFTWARE OR THIS
+LICENSE.
+
+12. Governing Law
+
+This License is governed by the laws of Spain, excluding conflict-of-laws rules.
+The courts of Madrid, Spain shall have exclusive jurisdiction, except where
+mandatory law provides otherwise.
+
+13. Contact
+
+contact@virtucamera.com
