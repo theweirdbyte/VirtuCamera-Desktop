@@ -1,6 +1,7 @@
 # VirtuCamera Desktop
 
-**VirtuCamera Desktop** is a free Windows app that helps you get VirtuCamera working on your computer.
+**VirtuCamera Desktop** is a free app for **Windows** and **macOS** that helps you get VirtuCamera
+working on your computer. The **Linux** version is on its way.
 
 > **Beta: work in progress.** VirtuCamera Desktop is still in its testing phase, so you may run into
 > errors or rough edges. If something doesn't work as expected, please let us know (see
@@ -9,46 +10,61 @@
 ## What it does
 
 - **Installation:** installs, updates and uninstalls the VirtuCamera plug-in for your 3D app (Maya,
-  Blender, Houdini, Cinema 4D, 3ds Max and Nuke). It picks the right plug-in for each version, so
-  you don't need to know where the files go.
+  Blender, Houdini, Cinema 4D and Nuke; and 3ds Max on Windows). It picks the right plug-in for each
+  version, so you don't need to know where the files go.
 - **Connection:** finds out why the VirtuCamera app on your phone can't connect to the plug-in
-  (firewall, network, internet, the computer's clock…) and fixes the firewall for you.
+  (firewall, network, internet, the computer's clock…). On Windows, it also fixes the firewall for
+  you.
 - **Performance:** checks why VirtuCamera may run slowly or stutter on your computer (processor,
   graphics, memory, power settings, Wi-Fi…) and tells you what to change.
 
 When a result has an answer in our [FAQ](https://virtucamera.com/faq/), click it to open that
 question.
 
+The Windows and macOS versions have the same three tabs and work the same way, but each one checks
+the things of its own system, so they aren't exactly the same: see
+[Differences on macOS](#differences-on-macos).
+
 ## Requirements
 
-- Windows 10 or Windows 11 (64-bit).
+- **Windows:** Windows 10 or Windows 11 (64-bit).
+- **macOS:** macOS 12 (Monterey) or later, on Apple Silicon or Intel Macs.
 - Nothing else to install.
-
-For now, VirtuCamera Desktop is only available for Windows. Versions for other operating systems
-will be considered later on.
 
 ## Download and run
 
-1. Go to [Releases](../../releases) and download the latest `VirtuCamera_Desktop_win_v<version>.zip`.
-2. Extract the zip.
-3. Double-click **VirtuCamera Desktop.exe**. There is no installer: the app runs as it is.
+Go to [Releases](../../releases) and download the latest file for your system:
 
-**If Windows shows "Windows protected your PC":** the app isn't signed with a paid certificate, so
-Windows SmartScreen may warn you the first time. Click **More info**, then **Run anyway**.
+- **Windows:** `VirtuCamera_Desktop_win_v<version>.zip`
+  1. Extract the zip.
+  2. Double-click **VirtuCamera Desktop.exe**. There is no installer: the app runs as it is.
 
-**Updates:** from version 0.9.3 on, the app updates itself. When a newer version is available,
-an **Update to v…** link appears next to the version number at the top. Click it and the app
-downloads the new version from GitHub and restarts. If you have 0.9.0, download the latest version
-here once by hand.
+  **If Windows shows "Windows protected your PC":** the app isn't signed with a paid certificate, so
+  Windows SmartScreen may warn you the first time. Click **More info**, then **Run anyway**.
+- **macOS:** `VirtuCamera_Desktop_mac_v<version>.dmg`
+  1. Open the dmg (double-click it).
+  2. Drag **VirtuCamera Desktop** to the **Applications** folder in that window.
+  3. Open **VirtuCamera Desktop** from your Applications folder. The app is signed and notarized
+     by Apple: if macOS asks whether you want to open an app downloaded from the internet, click
+     **Open**.
 
-**Administrator permission:** the app runs as your user and only asks for administrator
-permission when it needs to change or read the Windows Firewall (Windows asks once while the app
-is open). The buttons that need it show Windows' shield icon.
+**Updates:** the app updates itself (on Windows, from version 0.9.3 on). When a newer version is
+available, an **Update to v…** link appears next to the version number at the top. Click it and the
+app downloads the new version from GitHub and restarts. If you have Windows 0.9.0, download the
+latest version here once by hand.
+
+**Administrator permission:** the app runs as your user. On Windows, it only asks for
+administrator permission when it needs to change or read the Windows Firewall (Windows asks once
+while the app is open); the buttons that need it show Windows' shield icon. On macOS, it never asks
+for your password.
 
 ## How to use it
 
 The app has three tabs. In all of them, **Show details** (at the bottom) shows more information:
 versions, folders, numbers and the checks that are OK.
+
+The screenshots are from Windows. The macOS version looks the same, with the differences described
+in [Differences on macOS](#differences-on-macos).
 
 ### Installation
 
@@ -61,7 +77,7 @@ versions, folders, numbers and the checks that are OK.
    **Uninstall** removes it.
 
 If a version can't be installed yet, the app tells you why: for example, open that version of
-your 3D app once first, so that Windows creates its settings folder. The plug-in list comes from
+your 3D app once first, so that it creates its settings folder. The plug-in list comes from
 GitHub; **Refresh the plug-in list** gets it again.
 
 ### Connection
@@ -74,8 +90,8 @@ GitHub; **Refresh the plug-in list** gets it again.
 
 Leave **Port** as it is unless you changed it in the plug-in. **Phone IP** is optional (you'll find
 it in your phone's Wi-Fi settings): with it, the app also checks that your phone is on the same
-network. If Windows Firewall is blocking VirtuCamera, click **Fix firewall**; **Remove the firewall
-rule** undoes it.
+network. On Windows, if Windows Firewall is blocking VirtuCamera, click **Fix firewall**;
+**Remove the firewall rule** undoes it.
 
 ### Performance
 
@@ -85,18 +101,35 @@ rule** undoes it.
 2. Keep the phone connected and showing the viewport while the check runs.
 3. Click **Check**. It takes about 10 seconds.
 
-It rates your computer for your 3D app and checks the Windows settings that can slow it down
-(power plan, battery, the graphics card used by your 3D app), the current load and the Wi-Fi.
-With **Phone IP** it also measures the Wi-Fi delay to your phone. The results are a guide, not
-strict rules.
+It rates your computer for your 3D app and checks the system settings that can slow it down, the
+current load and the Wi-Fi. With **Phone IP** it also measures the Wi-Fi delay to your phone. The
+results are a guide, not strict rules.
+
+## Differences on macOS
+
+- **Installation:** 3ds Max only exists on Windows, so the macOS version doesn't show it.
+- **Connection:**
+  - There is no **Fix firewall** button: if the macOS firewall is blocking your 3D app, the app
+    tells you where to change it in System Settings.
+  - **Local Network access:** to check your phone, macOS needs your permission. If you type a
+    **Phone IP**, click **Allow access** under it, then **Allow** in macOS' window. If you said no
+    before, the button opens System Settings: turn on **VirtuCamera Desktop** in **Local Network**.
+    It's only needed for the phone check.
+  - **Black image on the phone:** VirtuCamera needs the **Screen Recording** permission for some 3D
+    apps. macOS doesn't let other apps check it, so the app always shows how to give it, with a link
+    that opens that page of System Settings.
+- **Performance:** it checks the processor (Apple Silicon or Intel), memory, Low Power Mode, the
+  graphics card used on Intel Macs with two, the current load and the Wi-Fi. On Apple Silicon, the
+  graphics are part of the chip and aren't rated on their own.
 
 ## Privacy
 
 - The app only connects to the internet to get the list of plug-ins from GitHub and download the
   one you choose, to check GitHub for a newer version of the app itself, and to check your
-  internet connection and your computer's clock (Microsoft's servers). It doesn't send any
-  information about you or your computer.
-- Its settings are kept in `%LOCALAPPDATA%\VirtuCamera\`.
+  internet connection and your computer's clock (Microsoft's servers on Windows, Apple's on macOS).
+  It doesn't send any information about you or your computer.
+- Its settings are kept in `%LOCALAPPDATA%\VirtuCamera\` on Windows and in
+  `~/Library/Application Support/VirtuCamera/` on macOS.
 - Support reports are only created when you tick the report box, and are saved on your Desktop
   for you to send them if you wish.
 
@@ -107,7 +140,7 @@ We'd be very grateful for your feedback. If you run into a problem, please write
 
 To help us understand and solve it quickly, please include as much detail as you can:
 
-- your Windows version, and your 3D app and its version;
+- your Windows or macOS version, and your 3D app and its version;
 - what you did, what you expected and what happened instead;
 - screenshots of the app and any error message;
 - the support report, if the problem is in the Connection or Performance tab (tick
