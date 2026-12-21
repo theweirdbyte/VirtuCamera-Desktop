@@ -1,7 +1,7 @@
 # VirtuCamera Desktop
 
-**VirtuCamera Desktop** is a free app for **Windows** and **macOS** that helps you get VirtuCamera
-working on your computer. The **Linux** version is on its way.
+**VirtuCamera Desktop** is a free app for **Windows**, **macOS** and **Linux** that helps you get
+VirtuCamera working on your computer.
 
 > **Beta: work in progress.** VirtuCamera Desktop is still in its testing phase, so you may run into
 > errors or rough edges. If something doesn't work as expected, please let us know (see
@@ -10,25 +10,27 @@ working on your computer. The **Linux** version is on its way.
 ## What it does
 
 - **Installation:** installs, updates and uninstalls the VirtuCamera plug-in for your 3D app (Maya,
-  Blender, Houdini, Cinema 4D and Nuke; and 3ds Max on Windows). It picks the right plug-in for each
+  Blender, Houdini and Nuke; Cinema 4D on Windows and macOS; and 3ds Max on Windows). It picks the right plug-in for each
   version, so you don't need to know where the files go.
 - **Connection:** finds out why the VirtuCamera app on your phone can't connect to the plug-in
   (firewall, network, internet, the computer's clock…). On Windows, it also fixes the firewall for
-  you.
+  you; on Linux, it gives you the exact command to open the port.
 - **Performance:** checks why VirtuCamera may run slowly or stutter on your computer (processor,
   graphics, memory, power settings, Wi-Fi…) and tells you what to change.
 
 When a result has an answer in our [FAQ](https://virtucamera.com/faq/), click it to open that
 question.
 
-The Windows and macOS versions have the same three tabs and work the same way, but each one checks
-the things of its own system, so they aren't exactly the same: see
-[Differences on macOS](#differences-on-macos).
+The Windows, macOS and Linux versions have the same three tabs and work the same way, but each one
+checks the things of its own system, so they aren't exactly the same: see
+[Differences on macOS](#differences-on-macos) and [Differences on Linux](#differences-on-linux).
 
 ## Requirements
 
 - **Windows:** Windows 10 or Windows 11 (64-bit).
 - **macOS:** macOS 12 (Monterey) or later, on Apple Silicon or Intel Macs.
+- **Linux:** 64-bit (x86_64) Linux with a desktop, such as Rocky Linux or RHEL 8 and 9, or Ubuntu
+  20.04 or later. It runs on X11 (on Wayland, through XWayland).
 - Nothing else to install.
 
 ## Download and run
@@ -47,6 +49,10 @@ Go to [Releases](../../releases) and download the latest file for your system:
   3. Open **VirtuCamera Desktop** from your Applications folder. The app is signed and notarized
      by Apple: if macOS asks whether you want to open an app downloaded from the internet, click
      **Open**.
+- **Linux:** `VirtuCamera_Desktop_linux_v<version>.tar.gz`
+  1. Extract it, for example in a terminal: `tar xzf VirtuCamera_Desktop_linux_v<version>.tar.gz`
+  2. Open the **VirtuCamera Desktop** folder and run **VirtuCameraDesktop**, or from a terminal:
+     `"VirtuCamera Desktop/VirtuCameraDesktop"`. There is no installer: the app runs as it is.
 
 **Updates:** the app updates itself (on Windows, from version 0.9.3 on). When a newer version is
 available, an **Update to v…** link appears next to the version number at the top. Click it and the
@@ -55,16 +61,17 @@ latest version here once by hand.
 
 **Administrator permission:** the app runs as your user. On Windows, it only asks for
 administrator permission when it needs to change or read the Windows Firewall (Windows asks once
-while the app is open); the buttons that need it show Windows' shield icon. On macOS, it never asks
-for your password.
+while the app is open); the buttons that need it show Windows' shield icon. On macOS and Linux, it
+never asks for your password.
 
 ## How to use it
 
 The app has three tabs. In all of them, **Show details** (at the bottom) shows more information:
 versions, folders, numbers and the checks that are OK.
 
-The screenshots are from Windows. The macOS version looks the same, with the differences described
-in [Differences on macOS](#differences-on-macos).
+The screenshots are from Windows. The macOS and Linux versions look the same, with the differences
+described in [Differences on macOS](#differences-on-macos) and
+[Differences on Linux](#differences-on-linux).
 
 ### Installation
 
@@ -122,14 +129,30 @@ results are a guide, not strict rules.
   graphics card used on Intel Macs with two, the current load and the Wi-Fi. On Apple Silicon, the
   graphics are part of the chip and aren't rated on their own.
 
+## Differences on Linux
+
+- **Installation:** Maya, Blender, Houdini and Nuke (there is no VirtuCamera plug-in for Cinema 4D
+  or 3ds Max on Linux).
+- **Connection:**
+  - There is no **Fix firewall** button: if **firewalld** (Rocky, RHEL, Fedora…) or **ufw** (Ubuntu,
+    Mint…) may be blocking VirtuCamera, the app tells you and gives you the exact command to open
+    the port. Click **Copy command** under it and paste it in a terminal (it asks for your
+    password there).
+  - If firewalld's rules can't be read without your password, the app doesn't ask for it: it tells
+    you that firewalld is on and gives you the same command.
+- **Performance:** it checks the processor, memory, the graphics card (and, on NVIDIA cards, that
+  NVIDIA's driver is in use), the power mode, the current load and the Wi-Fi.
+
 ## Privacy
 
 - The app only connects to the internet to get the list of plug-ins from GitHub and download the
   one you choose, to check GitHub for a newer version of the app itself, and to check your
-  internet connection and your computer's clock (Microsoft's servers on Windows, Apple's on macOS).
+  internet connection and your computer's clock (Microsoft's servers on Windows, Apple's on macOS,
+  kernel.org and pool.ntp.org on Linux).
   It doesn't send any information about you or your computer.
-- Its settings are kept in `%LOCALAPPDATA%\VirtuCamera\` on Windows and in
-  `~/Library/Application Support/VirtuCamera/` on macOS.
+- Its settings are kept in `%LOCALAPPDATA%\VirtuCamera\` on Windows, in
+  `~/Library/Application Support/VirtuCamera/` on macOS and in `~/.local/share/VirtuCamera/` on
+  Linux.
 - Support reports are only created when you tick the report box, and are saved on your Desktop
   for you to send them if you wish.
 
@@ -140,7 +163,7 @@ We'd be very grateful for your feedback. If you run into a problem, please write
 
 To help us understand and solve it quickly, please include as much detail as you can:
 
-- your Windows or macOS version, and your 3D app and its version;
+- your Windows, macOS or Linux version (on Linux, also your desktop), and your 3D app and its version;
 - what you did, what you expected and what happened instead;
 - screenshots of the app and any error message;
 - the support report, if the problem is in the Connection or Performance tab (tick
